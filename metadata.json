@@ -1,0 +1,6 @@
+{
+  "name": "M-Sports Kickboxing Alkmaar",
+  "description": "De conversieverhogende website van M-Sports Kickboxing in Alkmaar. Vraag direct een gratis proefles aan en ontdek onze energieke zaktrainingen, recreatieve kickbokslessen, jeugdgroepen en personal training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
